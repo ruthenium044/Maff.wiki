@@ -37,6 +37,12 @@ attributes &= ~MAGIC; //01100
 attributes &= ~(INTEL | MAGIC);
 ``` 
 
+Bitmask
+```CPP
+bool match = (attributes & MAGIC) != 0; //check if has any of the attributes
+bool match = (attributes & (MAGIC | INTEL)) != mask; //check if its exact mask combo
+``` 
+
 ## Code examples and stuff
 
 Binary sequence print out in C#
