@@ -20,6 +20,9 @@ Setting attributes
 attributes = 20; // 16 + 4
 attributes = MAGIC + CHARISMA;
 attributes = MAGIC | CHARISMA; //10100
+
+attributes = 0; //clear all
+attributes = ~0; //set all
 ```
 
 Adding
