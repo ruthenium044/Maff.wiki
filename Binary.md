@@ -1,10 +1,9 @@
 
-## Bitwise operators
+# Bitwise operators
 
 Bit operators are faster than * or / but same speed as + and -
 
-
-## Bit flags
+## Bit Flags
 Can set bools into an int basically
 
 ```CPP
@@ -37,10 +36,40 @@ attributes &= ~MAGIC; //01100
 attributes &= ~(INTEL | MAGIC);
 ``` 
 
-Bitmask
+## Bit Mask
 ```CPP
 bool match = (attributes & MAGIC) != 0; //check if has any of the attributes
 bool match = (attributes & (MAGIC | INTEL)) != mask; //check if its exact mask combo
+``` 
+
+## Bit Shift
+
+Setting flags without the numbers
+```CPP
+MAGIC = 1 << 5; //0001 0000
+INTEL = 1 << 4; //0000 1000
+CHAR  = 1 << 3; //0000 0100
+FLY   = 1 << 2; //0000 0010
+INV   = 1;      //0000 0001
+```
+
+Data packing
+```CPP
+packed |= (A << 16 - 6); // 11 0111
+packed |= (B << 10 - 5); //  1 0001
+packed |= (C <<  5 - 4); //    1101
+//1101 1110 0011 1010
+``` 
+
+Data unpacking
+```CPP
+mask = A << 10;
+A = (packed & mask) >> 10;
+mask = B << 5;
+B = (packed & mask) >> 5;
+C = packed;
+
+//1101 1110 0011 1010
 ``` 
 
 ## Code examples and stuff
