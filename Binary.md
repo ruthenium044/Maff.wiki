@@ -71,11 +71,3 @@ C = packed;
 
 //1101 1110 0011 1010
 ``` 
-
-## Code examples and stuff
-
-Binary sequence print out in C#
-
-![image](https://user-images.githubusercontent.com/31730144/161002051-79c59c94-8517-43eb-b262-b3a12a83e9b2.png)
- 
-
