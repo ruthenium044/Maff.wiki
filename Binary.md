@@ -45,7 +45,7 @@ attributes ^= (INTEL | MAGIC);
 ## Bit Mask
 ```CPP
 bool match = (attributes & MAGIC) != 0; //check if has any of the attributes
-bool match = (attributes & (MAGIC | INTEL)) != mask; //check if its exact mask combo
+bool match = (attributes & (MAGIC | INTEL)) == mask; //check if its exact mask combo
 ``` 
 
 ## Bit Shift
