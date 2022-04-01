@@ -36,6 +36,12 @@ attributes &= ~MAGIC; //01100
 attributes &= ~(INTEL | MAGIC);
 ``` 
 
+Toggling
+```CPP
+attributes ^= MAGIC; //01100
+attributes ^= (INTEL | MAGIC);
+``` 
+
 ## Bit Mask
 ```CPP
 bool match = (attributes & MAGIC) != 0; //check if has any of the attributes
@@ -68,6 +74,5 @@ A = (packed & mask) >> 10;
 mask = B << 5;
 B = (packed & mask) >> 5;
 C = packed;
-
-//1101 1110 0011 1010
 ``` 
+
