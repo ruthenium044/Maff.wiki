@@ -52,10 +52,10 @@ bool match = (attributes & (MAGIC | INTEL)) != mask; //check if its exact mask c
 
 Setting flags without the numbers
 ```CPP
-MAGIC = 1 << 5; //0001 0000
-INTEL = 1 << 4; //0000 1000
-CHAR  = 1 << 3; //0000 0100
-FLY   = 1 << 2; //0000 0010
+MAGIC = 1 << 4; //0001 0000
+INTEL = 1 << 3; //0000 1000
+CHAR  = 1 << 2; //0000 0100
+FLY   = 1 << 1; //0000 0010
 INV   = 1;      //0000 0001
 ```
 
