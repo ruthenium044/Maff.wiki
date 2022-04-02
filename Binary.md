@@ -76,3 +76,20 @@ B = (packed & mask) >> 5;
 C = packed;
 ``` 
 
+## Bit Board
+
+Used to store each element on a board in a separate array. Player1, Player2, Resource1, Resource2 and so on.
+
+
+long board = 0; //0 * 64
+
+Array flattening
+
+index = row * width + column;
+//adding the index
+mask = 0 << index;
+board |= mask;
+
+//botboard vid minute 6 set cell state
+//get cell state minute 7.3
+//cell count 8.50
