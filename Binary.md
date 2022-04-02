@@ -85,11 +85,31 @@ long board = 0; //0 * 64
 
 Array flattening
 
+```CPP
 index = row * width + column;
 //adding the index
 mask = 0 << index;
 board |= mask;
+```
 
-//botboard vid minute 6 set cell state
-//get cell state minute 7.3
-//cell count 8.50
+Set cell state
+```CPP
+long newBit = 1L << (row * width + col);
+board |= newBit;
+```
+
+Get cell state
+```CPP
+mask = 1L << (row * width + col);
+board = (board & mask) != 0;
+```
+
+Get cell count
+```CPP
+temp = board;
+while(temp != 0)
+{
+    temp &= temp - 1;
+    count++;
+}
+```
