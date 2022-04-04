@@ -1,6 +1,9 @@
 
 ## Bitwise operators
 
+<img src = "https://user-images.githubusercontent.com/31730144/161545606-138e6dc5-038d-4558-9bda-29e591c69b9c.png" width = "400">
+
+
 Bit operators are faster than * or / but same speed as + and -
 
 Bit type size
