@@ -107,7 +107,7 @@ board |= newBit;
 Get cell state
 ```CPP
 mask = 1L << (row * width + col);
-board = (board & mask) != 0;
+(board & mask) != 0;
 ```
 
 Get cell count
