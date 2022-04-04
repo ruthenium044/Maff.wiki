@@ -100,22 +100,21 @@ board |= mask;
 
 Set cell state
 ```CPP
-long newBit = 1L << (row * width + col);
+long newBit = 1L << index;
 board |= newBit;
 ```
 
 Get cell state
 ```CPP
-mask = 1L << (row * width + col);
+mask = 1L << index;
 (board & mask) != 0;
 ```
 
 Get cell count
 ```CPP
-temp = board;
-while(temp != 0)
+while(board != 0)
 {
-    temp &= temp - 1;
+    board &= board - 1;
     count++;
 }
 ```
