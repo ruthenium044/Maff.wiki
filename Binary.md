@@ -42,6 +42,11 @@ attributes ^= MAGIC; //01100
 attributes ^= (INTEL | MAGIC);
 ``` 
 
+Bit type size
+```CPP
+sizeof(value) * 8;
+```
+
 ## Bit Mask
 
 If there's just one bit in the mask set, then they will be the same,
@@ -85,9 +90,6 @@ C = packed;
 ## Bit Board
 
 Used to store each element on a board in a separate array. Player1, Player2, Resource1, Resource2 and so on.
-
-
-long board = 0; //0 * 64
 
 Array flattening
 
