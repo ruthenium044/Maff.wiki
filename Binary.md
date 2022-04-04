@@ -1,7 +1,12 @@
 
-# Bitwise operators
+## Bitwise operators
 
 Bit operators are faster than * or / but same speed as + and -
+
+Bit type size
+```CPP
+sizeof(value) * 8;
+```
 
 ## Bit Flags
 Can set bools into an int basically
@@ -41,11 +46,6 @@ Toggling
 attributes ^= MAGIC; //01100
 attributes ^= (INTEL | MAGIC);
 ``` 
-
-Bit type size
-```CPP
-sizeof(value) * 8;
-```
 
 ## Bit Mask
 
