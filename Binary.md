@@ -43,11 +43,15 @@ attributes ^= (INTEL | MAGIC);
 ``` 
 
 ## Bit Mask
+
+If there's just one bit in the mask set, then they will be the same,
+but if there are multiple bits set in the mask, they're different.
+
 ```CPP
 mask = MAGIC;
-bool match = (attributes & mask) != 0; //check if has any of the mask attirbutes
+bool match = (attributes & mask) != 0; //true if any of the bits in mask are set 
 mask = (MAGIC | INTEL);
-bool match = (attributes & mask) == mask; //check if its exact mask combo
+bool match = (attributes & mask) == mask; //will be true if all of the bits in mask are set
 ``` 
 
 ## Bit Shift
