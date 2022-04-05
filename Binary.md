@@ -105,13 +105,13 @@ board |= mask;
 
 Set cell state
 ```CPP
-long newBit = 1L << index;
+long newBit = 1 << index;
 board |= newBit;
 ```
 
 Get cell state
 ```CPP
-mask = 1L << index;
+mask = 1 << index;
 (board & mask) != 0;
 ```
 
