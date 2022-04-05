@@ -1,5 +1,5 @@
 
-## Bitwise operators
+# Bitwise operators
 
 <img src = "https://user-images.githubusercontent.com/31730144/161545606-138e6dc5-038d-4558-9bda-29e591c69b9c.png" width = "400">
 
@@ -95,7 +95,7 @@ B = (packed & mask) >> 5;
 C = packed;
 ``` 
 
-## Bit Board
+# Bit Board
 
 Used to store each element on a board in a separate array. Player1, Player2, Resource1, Resource2 and so on.
 
@@ -129,7 +129,7 @@ while(board != 0)
 }
 ```
 
-## Arithmetic
+# Arithmetic
 
 Addition
 ```CPP
