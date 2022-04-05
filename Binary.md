@@ -11,6 +11,11 @@ Bit type size
 sizeof(value) * 8;
 ```
 
+Cast bit value to correct bit type
+```CPP
+tatic_cast<BitType>(1) << index;
+```
+
 ## Bit Flags
 Can set bools into an int basically
 
