@@ -1,6 +1,0 @@
-
-
-Distance
-```CPP
-
-```
