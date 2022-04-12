@@ -114,6 +114,12 @@ long newBit = 1 << index;
 board |= newBit;
 ```
 
+Remove cell state
+```CPP
+long newBit = 1 << index;
+board &= ~newBit;
+```
+
 Get cell state
 ```CPP
 mask = 1 << index;
