@@ -1,5 +1,3 @@
-
-
 Distance
 ```CPP
 sqrt(pow(x1 - x2, 2) + pow(y1 - y2, 2));
@@ -31,3 +29,19 @@ Deg to rad
 value *= PI / 180;
 ```
 
+Rotate rad
+```CPP
+if(clockwise)
+{
+    angle = 2 * PI - angle;
+}
+x = vector.x * cos(angle) - vector.y * sin(angle);
+y = vector.x * sin(angle) + vector.y * cos(angle);
+```
+
+Cross
+```CPP
+x = vector1.y * vector2.z - vector1.z * vector2.y;
+y = vector1.z * vector2.x - vector1.x * vector2.z;
+z = vector1.x * vector2.y - vector1.y * vector2.x;
+```
