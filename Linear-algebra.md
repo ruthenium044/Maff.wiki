@@ -45,3 +45,16 @@ x = vector1.y * vector2.z - vector1.z * vector2.y;
 y = vector1.z * vector2.x - vector1.x * vector2.z;
 z = vector1.x * vector2.y - vector1.y * vector2.x;
 ```
+
+Look at
+```CPP
+dir = focusPoint - vector;
+angle = angle(forward, dir);
+
+clockwise = false;
+if(cross(forward, dir).z < 0)
+{
+    clockwise = true;
+}
+rotate();
+```
