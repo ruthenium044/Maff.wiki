@@ -9,5 +9,4 @@ Normal
 ```CPP
 vector.x /= dist;
 vector.y /= dist;
-vector.z /= dist;
 ```
