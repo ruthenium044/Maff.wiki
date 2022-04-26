@@ -49,13 +49,13 @@ z = vector1.x * vector2.y - vector1.y * vector2.x;
 Look at
 ```CPP
 dir = focusPoint - vector;
-angle = angle(forward, dir);
+angle = Angle(forward, dir);
 
 clockwise = false;
-if(cross(forward, dir).z < 0)
+if(Cross(forward, dir).z < 0)
 {
     clockwise = true;
 }
-rotate();
+Rotate();
 ```
 
