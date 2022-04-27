@@ -59,3 +59,10 @@ if(Cross(forward, dir).z < 0)
 Rotate();
 ```
 
+Translate
+```CPP
+position.x + vector.x;
+position.y + vector.y;
+position.z + vector.z;
+```
+
