@@ -1,22 +1,28 @@
-Distance
+Magnitude
 ```CPP
-sqrt(pow(x1 - x2, 2) + pow(y1 - y2, 2));
+SquareRoot(Square(vector.X) + Square(vector.Y) + Square(vector.Z));
 ```
 
-Normal
+Distance
 ```CPP
-vector.x /= dist;
-vector.y /= dist;
+SquareRoot(Square(vector1.X - vector2.X) + Square(vector1.Y - vector2.Y) + Square(vector1.Z - vector2.Z));
 ```
 
 Dot
 ```CPP
-vector1.x * vector2.x + vector1.y * vector2.y;
+vector1.X * vector2.X + vector1.Y * vector2.Y;
+```
+
+Normal
+```CPP
+vector.X /= mag;
+vector.Y /= mag;
+vector.Z /= mag;
 ```
 
 Angle rad
 ```CPP
-acos(Dot(vector1, vector2) / Dist(vector.zero, vector1) * Dist(vector.zero, vector2));
+acos(Dot(vector1, vector2) / Magnitude(vector1) * Magnitude(vector2));
 ```
 
 Rad to deg
