@@ -37,12 +37,12 @@ value *= PI / 180;
 
 Rotate rad
 ```CPP
-if(clockwise)
+if (clockwise)
 {
     angle = 2 * PI - angle;
 }
-x = vector.x * cos(angle) - vector.y * sin(angle);
-y = vector.x * sin(angle) + vector.y * cos(angle);
+vector.X = vector.X * cos(angle) - vector.Y * sin(angle);
+vector.Y = vector.X * sin(angle) + vector.Y * cos(angle);
 ```
 
 Cross
